@@ -1,8 +1,8 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg?v=80">
-  <img alt="Mark: Full-Stack Engineer, React/Next.js TypeScript" src="light_mode.svg?v=80">
+  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg?v=81">
+  <img alt="Mark: Full-Stack Engineer, React/Next.js TypeScript" src="light_mode.svg?v=81">
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="graph_dark.svg?v=80">
-  <img alt="Daily GitHub contributions for the current month" src="graph_light.svg?v=80">
+  <source media="(prefers-color-scheme: dark)" srcset="graph_dark.svg?v=81">
+  <img alt="Daily GitHub contributions for the current month" src="graph_light.svg?v=81">
 </picture>
